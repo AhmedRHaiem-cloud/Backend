@@ -1,0 +1,53 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build",
+			"type": "shell",
+			"command": "& \"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" Backend.sln",
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		},
+		{
+			"label": "build",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-Command",
+				"& \"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" Backend.sln"
+			],
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		},
+		{
+			"label": "start-web-server",
+			"type": "shell",
+			"command": "C:\\Program Files\\IIS Express\\iisexpress.exe",
+			"args": [
+				"/path:C:\\Users\\Developpement1\\Source\\Repos\\Backend",
+				"/port:44364",
+				"/systray:false"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "start-backend-server",
+			"type": "shell",
+			"command": "C:\\Program Files\\IIS Express\\iisexpress.exe",
+			"args": [
+				"/path:C:\\Users\\Developpement1\\Source\\Repos\\Backend",
+				"/port:44364",
+				"/systray:false"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
